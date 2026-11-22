@@ -1,10 +1,10 @@
 {
-  "assinatura": "5c5d5a8c642304674604648219fea98a287762d7a98ef155da940ed412e607d4559a48d43406ca79ca4209cc1779da83d3b3ba4fc16f339073720bfd5f254f05",
-  "data": "2026-11-02",
+  "assinatura": "6f14c4725155664dda7beab2fdcb9906125706a4489909032ebc84f4a842a6e298044bb8c7e827823a0d3bc63dc1c024bf5021ead55d841ab9095f9aca3cef0d",
+  "data": "2026-11-22",
   "esquema": 1,
-  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.10/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
-  "notas": "Correção importante: o programa abre sempre na tela Avançada. A tela Clássica foi aposentada (nas versões 1.1.8 e 1.1.9 ela não abria, e quem a tinha escolhido ficava sem acesso ao programa).",
-  "sha256": "79966e643d50398c9b1fc070c25cc5a6c105a9e861def0fea172251d80d68ab9",
-  "tamanho": 268731076,
-  "versao": "1.1.10"
+  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.11/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
+  "notas": "Montagem da gráfica importada: cada pose agora tem o seu próprio número (antes a 1ª e a 2ª ficavam com o mesmo número e mudar uma mudava a outra).",
+  "sha256": "880f5b85964ed7a48f20993e9a9657a0eedf0974d9443cab1c222f1c8024c09d",
+  "tamanho": 271522655,
+  "versao": "1.1.11"
 }
