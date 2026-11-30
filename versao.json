@@ -1,10 +1,10 @@
 {
-  "assinatura": "6f14c4725155664dda7beab2fdcb9906125706a4489909032ebc84f4a842a6e298044bb8c7e827823a0d3bc63dc1c024bf5021ead55d841ab9095f9aca3cef0d",
-  "data": "2026-11-22",
+  "assinatura": "848c48f5d8023454d46ef6f440794c882ebc6418702c93c9f7555fed30ad369e20ac5f58249e8c0994e8c6408bbfb4d069ab2161b0e84ca0b9656f1307af0309",
+  "data": "2026-11-29",
   "esquema": 1,
-  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.11/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
-  "notas": "Montagem da gráfica importada: cada pose agora tem o seu próprio número (antes a 1ª e a 2ª ficavam com o mesmo número e mudar uma mudava a outra).",
-  "sha256": "880f5b85964ed7a48f20993e9a9657a0eedf0974d9443cab1c222f1c8024c09d",
-  "tamanho": 271522655,
-  "versao": "1.1.11"
+  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.12/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
+  "notas": "Pinça do material no importar montagem e na aba Montagem (as poses encostam nela). Na Montagem, escolha outro formato de papel para testar. A importação de montagem reconhece PDFs recortados rente à faca (aba de cola sem o traço de fora).",
+  "sha256": "8a31929cda81e36881d539e8902d1c836dc023f821f66d11d42166d48343d13d",
+  "tamanho": 271509933,
+  "versao": "1.1.12"
 }
