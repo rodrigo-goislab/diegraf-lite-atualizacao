@@ -1,10 +1,10 @@
 {
-  "assinatura": "848c48f5d8023454d46ef6f440794c882ebc6418702c93c9f7555fed30ad369e20ac5f58249e8c0994e8c6408bbfb4d069ab2161b0e84ca0b9656f1307af0309",
-  "data": "2026-11-29",
+  "assinatura": "97ad5d09cdec786da628629e2fac3fa8d1aac83a8b346b553860d43a1a00c0cb92d92f90b6ba46cb043908ea357ca93214f77eb8153c8a780ad1d4cd59529d03",
+  "data": "2026-12-02",
   "esquema": 1,
-  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.12/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
-  "notas": "Pinça do material no importar montagem e na aba Montagem (as poses encostam nela). Na Montagem, escolha outro formato de papel para testar. A importação de montagem reconhece PDFs recortados rente à faca (aba de cola sem o traço de fora).",
-  "sha256": "8a31929cda81e36881d539e8902d1c836dc023f821f66d11d42166d48343d13d",
-  "tamanho": 271509933,
-  "versao": "1.1.12"
+  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.13/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
+  "notas": "Novo: DIEGRAF Montagem Rápida (PRO), com atalho próprio na área de trabalho: escolha o SKU e a máquina, solte as artes, numere as poses, adicione cadernos, escreva o rodapé e gere o PDF da montagem. Os atalhos agora se chamam DIEGRAF STUDIO (sem LITE no nome).",
+  "sha256": "f794aedc4d89de443b69dff0d5f24d42e7abad064c769d2942102f89359322a1",
+  "tamanho": 273918067,
+  "versao": "1.1.13"
 }
