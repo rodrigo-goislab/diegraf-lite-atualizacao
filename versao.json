@@ -1,10 +1,10 @@
 {
-  "assinatura": "97ad5d09cdec786da628629e2fac3fa8d1aac83a8b346b553860d43a1a00c0cb92d92f90b6ba46cb043908ea357ca93214f77eb8153c8a780ad1d4cd59529d03",
+  "assinatura": "4b7fbb387a652355486a0bd9f64167d3767b247c73916b4c94ac94d64279d3f24bc82fbd8e523ced30d3330bac7bec28a96d1e2f425455b11c6aa45d193ffd06",
   "data": "2026-12-02",
   "esquema": 1,
-  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.13/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
-  "notas": "Novo: DIEGRAF Montagem Rápida (PRO), com atalho próprio na área de trabalho: escolha o SKU e a máquina, solte as artes, numere as poses, adicione cadernos, escreva o rodapé e gere o PDF da montagem. Os atalhos agora se chamam DIEGRAF STUDIO (sem LITE no nome).",
-  "sha256": "f794aedc4d89de443b69dff0d5f24d42e7abad064c769d2942102f89359322a1",
-  "tamanho": 273918067,
-  "versao": "1.1.13"
+  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.14/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
+  "notas": "Montagem Rápida: a janela abre no centro da tela com metade do tamanho e lembra o tamanho e a posição em que o usuário a deixou.",
+  "sha256": "a86c934abfcd19d2eee6df0395b6c00a21e2470f2e742f16e95e8ba17b9f18c1",
+  "tamanho": 273941526,
+  "versao": "1.1.14"
 }
