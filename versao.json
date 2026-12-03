@@ -1,10 +1,10 @@
 {
-  "assinatura": "4b7fbb387a652355486a0bd9f64167d3767b247c73916b4c94ac94d64279d3f24bc82fbd8e523ced30d3330bac7bec28a96d1e2f425455b11c6aa45d193ffd06",
+  "assinatura": "78915772fd1da864850ad444fbfef06dfdb9a2f2d10ab252848a5f9358fc3059a59f9e186fd93a4caa5ad3d0a1cf7c550b5f064332d56635249f32d9f4e35c0a",
   "data": "2026-12-02",
   "esquema": 1,
-  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.14/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
-  "notas": "Montagem Rápida: a janela abre no centro da tela com metade do tamanho e lembra o tamanho e a posição em que o usuário a deixou.",
-  "sha256": "a86c934abfcd19d2eee6df0395b6c00a21e2470f2e742f16e95e8ba17b9f18c1",
-  "tamanho": 273941526,
-  "versao": "1.1.14"
+  "instalador_url": "https://github.com/rodrigo-goislab/diegraf-lite-atualizacao/releases/download/v1.1.15/DIEGRAF_STUDIO_LITE_Setup_v1.0.exe",
+  "notas": "Montagem Rápida: o F/V vale só para o caderno escolhido; selecione várias poses e arraste o PDF (da lista ou direto do Explorer) para elas, e a arte cai em todas as poses selecionadas.",
+  "sha256": "7fd92a281b4c2c8a786fe8a792605766d7b15213b5eb0e3d89dccebf3244dde6",
+  "tamanho": 274002913,
+  "versao": "1.1.15"
 }
